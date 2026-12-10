@@ -232,28 +232,6 @@ activity_stream:
       type: ping_explore
       views:
         base_view: impression_stats_flat
-search_private:
-  glean_app: false
-  connection: bigquery-oauth
-  pretty_name: Search Private
-  owners:
-    - xluo@mozilla.com
-    - skahmann@mozilla.com
-    - ctroy@mozilla.com
-  spoke: looker-spoke-private
-  views:
-    search_term_sanitization_job_metadata_daily:
-      type: table_view
-      tables:
-        - table: moz-fx-data-shared-prod.search_terms_derived.sanitization_job_metadata_v2
-    sanitization_job_languages:
-      type: table_view
-      tables:
-        - table: moz-fx-data-shared-prod.search_terms.sanitization_job_languages
-    search_term_data_validation_reports:
-      type: table_view
-      tables:
-        - table: moz-fx-data-shared-prod.search_terms_derived.search_term_data_validation_reports_v1
 search:
   glean_app: false
   owners:
