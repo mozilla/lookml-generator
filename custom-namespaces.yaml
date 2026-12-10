@@ -2827,3 +2827,11 @@ ai_usage:
       type: table_view
       tables:
         - table: moz-fx-data-shared-prod.ai_usage_derived.openai_costs_v1
+webcompat_private:
+  glean_app: false
+  connection: bigquery-oauth
+  pretty_name: Webcompat Private
+  owners:
+    - bchauvet@mozilla.com
+    - ezuehlcke@mozilla.com
+  spoke: looker-spoke-private
