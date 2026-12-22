@@ -2770,6 +2770,11 @@ braze:
   owners:
     - lmcfall@mozilla.com
   pretty_name: Braze Interactions
+  views:
+    braze_sends_combined:
+      type: table_view
+      tables:
+        - table: moz-fx-data-shared-prod.braze_derived.braze_sends_combined_v1
 ai_usage:
   glean_app: false
   owners:
